@@ -1,32 +1,8 @@
 import type { Metadata } from "next";
-import { Instrument_Serif, Cormorant_Garamond, Manrope } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/navigation/Header";
 import { Footer } from "@/components/navigation/Footer";
 import { STUDIO_INFO } from "@/data/studio";
-
-const instrumentSerif = Instrument_Serif({
-  subsets: ["latin"],
-  weight: ["400"],
-  style: ["normal", "italic"],
-  variable: "--font-instrument-serif",
-  display: "swap",
-});
-
-const cormorant = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  style: ["normal", "italic"],
-  variable: "--font-cormorant",
-  display: "swap",
-});
-
-const manrope = Manrope({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
-  variable: "--font-manrope",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://spacezin.in"),
@@ -95,10 +71,7 @@ export default function RootLayout({
   };
 
   return (
-    <html
-      lang="en"
-      className={`${instrumentSerif.variable} ${cormorant.variable} ${manrope.variable}`}
-    >
+    <html lang="en">
       <body className="min-h-screen flex flex-col bg-ivory text-charcoal antialiased">
         <script
           type="application/ld+json"
