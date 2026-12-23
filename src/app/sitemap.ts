@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { PROJECTS } from "@/data/projects";
+import { STUDIO_TEAM } from "@/data/studio";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://spacezin.in";
@@ -25,5 +26,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...staticRoutes, ...projectRoutes];
+  const teamRoutes = STUDIO_TEAM.map((member) => ({
+    url: `${baseUrl}/team/${member.slug}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly" as const,
+    priority: 0.6,
+  }));
+
+  return [...staticRoutes, ...projectRoutes, ...teamRoutes];
 }

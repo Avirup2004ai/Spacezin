@@ -17,9 +17,14 @@ export interface ApproachStage {
 
 export interface TeamMember {
   index: string;
+  slug: string;
   name: string;
   role: string;
   initials: string;
+  photo?: string;
+  summary: string;
+  focusAreas: string[];
+  studioLocation: string;
 }
 
 export interface ClientLogo {
@@ -204,23 +209,57 @@ export const APPROACH_STAGES: ApproachStage[] = [
 export const STUDIO_TEAM: TeamMember[] = [
   {
     index: "01",
+    slug: "soumen-laha",
     name: "Soumen Laha",
     role: "Founder & Creative Director",
     initials: "SL",
+    summary:
+      "Leading SPACEZIN's architectural and interior design direction since 2015, overseeing residential, corporate, hospitality, and retail commissions across India.",
+    focusAreas: [
+      "Architectural & Interior Direction",
+      "Concept & Spatial Strategy",
+      "Client Brief Alignment",
+      "Turnkey Design Oversight",
+    ],
+    studioLocation: "Begampur, Hooghly, West Bengal",
   },
   {
     index: "02",
+    slug: "dipam-chakraborty",
     name: "Dipam Chakraborty",
     role: "Interior Designer",
     initials: "DC",
+    summary:
+      "Translating client briefs into cohesive spatial layouts, material palettes, lighting plans, and bespoke furniture and interior detailing.",
+    focusAreas: [
+      "Space Planning & Circulation",
+      "Material & Finish Selection",
+      "Lighting & Ceiling Concepts",
+      "Furniture & Styling Detailing",
+    ],
+    studioLocation: "Begampur, Hooghly, West Bengal",
   },
   {
     index: "03",
+    slug: "rohan-langal",
     name: "Rohan Langal",
     role: "Project Coordinator",
     initials: "RL",
+    summary:
+      "Coordinating civil, electrical, MEP, and turnkey execution teams to maintain predefined project timelines and consistent on-site workmanship.",
+    focusAreas: [
+      "Turnkey Site Coordination",
+      "Timeline & Budget Tracking",
+      "MEP & Engineering Alignment",
+      "Handover & Quality Inspection",
+    ],
+    studioLocation: "Begampur, Hooghly, West Bengal",
   },
 ];
+
+export function getTeamMemberBySlug(slug: string): TeamMember | undefined {
+  return STUDIO_TEAM.find((m) => m.slug === slug);
+}
 
 export const CLIENT_LOGOS: ClientLogo[] = [
   { name: "Sony India", logo: "/assets/clients/p3_img3_600x600.jpeg", sector: "Corporate & Showroom" },

@@ -40,7 +40,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/about" className="hover:text-ivory transition-colors">
-                  About the Studio
+                  About Us
                 </Link>
               </li>
               <li>

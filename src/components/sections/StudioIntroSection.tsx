@@ -47,7 +47,7 @@ export function StudioIntroSection() {
                   href="/about"
                   className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] font-medium text-charcoal border-b border-charcoal/35 pb-1.5 hover:border-charcoal transition-colors"
                 >
-                  <span>About the Studio</span>
+                  <span>About Us</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />
                 </Link>
               </div>
