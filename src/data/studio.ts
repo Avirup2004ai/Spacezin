@@ -47,6 +47,8 @@ export const STUDIO_INFO = {
   brand: "SPACEZIN",
   tagline: "Inspired Interior",
   established: 2015,
+  heroYoutubeId: "NoWyNgAQe34",
+  heroVideo: undefined as string | undefined,
   stats: [
     { label: "Established", value: "2015", note: "Over a decade of architectural & interior practice" },
     { label: "Completed Projects", value: "100+", note: "Residential, corporate, hospitality & retail" },
